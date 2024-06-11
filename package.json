@@ -1,0 +1,23 @@
+{
+  "name": "website-crawler-ts",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "ts-node src/cli.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "jsdom": "^24.1.0",
+    "typescript": "^5.4.5",
+    "redis": "^4.6.14"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.2",
+    "@types/jsdom": "^21.1.7",
+    "@types/redis": "^4.0.11",
+    "ts-node": "^10.9.2"
+  }
+}
